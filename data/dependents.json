@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-22",
+  "date": "2026-11-29",
   "top": [
     {
       "owner": "off-grid-ai",
       "repo": "OGAM",
-      "stars": 3450
+      "stars": 3674
     },
     {
       "owner": "loomax-labs",
       "repo": "InferrLM",
-      "stars": 115
+      "stars": 116
     },
     {
       "owner": "roboflow",
       "repo": "supervision-js",
-      "stars": 17
+      "stars": 18
     },
     {
       "owner": "msluszniak",
